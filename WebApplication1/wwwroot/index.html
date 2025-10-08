@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>People Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 2rem; }
+        form, .card { max-width: 420px; padding: 1rem; border: 1px solid #ddd; border-radius: 12px; }
+        label { display:block; margin-top: .75rem; }
+        input { width:100%; padding:.6rem; margin-top:.25rem; }
+        button { margin-top:1rem; padding:.6rem 1rem; cursor:pointer; }
+        ul { padding-left: 1.2rem; }
+    </style>
+</head>
+<body>
+<h1>Add a Person</h1>
+<form id="person-form">
+    <label>First name
+        <input id="firstName" required />
+    </label>
+    <label>Last name
+        <input id="lastName" required />
+    </label>
+    <button type="submit">Save</button>
+    <p id="msg" aria-live="polite"></p>
+</form>
+
+<div class="card" style="margin-top:1.5rem">
+    <h2>People</h2>
+    <ul id="people"></ul>
+</div>
+
+<script type="module" src="/index.js"></script>
+</body>
+</html>
